@@ -10,6 +10,7 @@ const Header = () => {
  <Link to='/' ><a href="">Home</a></Link>
  <Link  to='/about'><a href="">About</a></Link>
  <Link to='/products' ><a href="">Products</a></Link>
+ <Link to="/Signin"><a href="">SignIn</a></Link>
  
 
   
